@@ -5,9 +5,15 @@ import java.time.LocalDateTime;
 import com.lms.project.utils.ModuleType;
 import com.lms.project.utils.PermissionType;
 
+import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
 public class PermissionResponse {
 
     private Long id;

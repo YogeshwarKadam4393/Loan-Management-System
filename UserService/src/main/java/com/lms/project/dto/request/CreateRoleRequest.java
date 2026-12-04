@@ -16,10 +16,11 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class CreateRoleRequest {
 
-	@NotNull(message = "Role is required")
-	private RoleType roleName;
+    @NotNull(message = "Role is required")
+    private RoleType roleName;
 
-	@Size(max = 255, message = "Description cannot exceed 255 characters")
-	private String description;
+    @Size(max = 255, message = "Description cannot exceed 255 characters")
+    private String description;
+    
 
 }

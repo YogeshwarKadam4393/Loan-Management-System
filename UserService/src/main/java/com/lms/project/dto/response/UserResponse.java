@@ -1,14 +1,18 @@
 package com.lms.project.dto.response;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.Set;
 
-import com.lms.project.utils.Gender;
-import com.lms.project.utils.RoleType;
-
+import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
 public class UserResponse {
 
     private Long id;
@@ -21,26 +25,31 @@ public class UserResponse {
 
     private String lastName;
 
+    private String fullName;
+
     private String email;
 
     private String mobileNumber;
 
-    private String dateOfBirth;
+    private LocalDate dateOfBirth;
 
-    private Gender gender;
+    private String gender;
+
+    private String aadhaarNumber;
+
+    private String panNumber;
+
+    private Boolean active;
 
     private String profilePhoto;
 
-    private Boolean active;
+    private BranchResponse branch;
+
+    private AddressResponse address;
+
+    private Set<RoleResponse> roles;
 
     private LocalDateTime createdAt;
 
     private LocalDateTime updatedAt;
-
-    private Set<RoleType> roles;
-
-    private BranchSummary branch;
-
-    private AddressResponse address;
-
 }

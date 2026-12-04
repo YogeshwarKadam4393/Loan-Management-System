@@ -1,8 +1,8 @@
 package com.lms.project.exception;
 
-import org.springframework.web.bind.annotation.RestControllerAdvice;
+public class UnauthorizedException extends RuntimeException {
 
-@RestControllerAdvice
-public class UnauthorizedException {
-
+    public UnauthorizedException(String msg) {
+        super(msg);
+    }
 }

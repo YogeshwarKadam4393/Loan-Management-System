@@ -1,8 +1,8 @@
 package com.lms.project.exception;
 
-import org.springframework.web.bind.annotation.RestControllerAdvice;
+public class ResourceNotFoundException extends RuntimeException {
 
-@RestControllerAdvice
-public class ResourceNotFoundException {
-
+    public ResourceNotFoundException(String msg) {
+        super(msg);
+    }
 }

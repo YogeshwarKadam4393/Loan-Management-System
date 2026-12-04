@@ -1,8 +1,8 @@
 package com.lms.project.exception;
 
-import org.springframework.web.bind.annotation.RestControllerAdvice;
+public class BadRequestException extends RuntimeException {
 
-@RestControllerAdvice
-public class BadRequestException {
-
+    public BadRequestException(String msg) {
+        super(msg);
+    }
 }
