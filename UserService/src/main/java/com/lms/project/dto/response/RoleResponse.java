@@ -1,13 +1,18 @@
 package com.lms.project.dto.response;
 
 import java.time.LocalDateTime;
-import java.util.Set;
 
 import com.lms.project.utils.RoleType;
 
+import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
 public class RoleResponse {
 
     private Long id;
@@ -21,7 +26,5 @@ public class RoleResponse {
     private LocalDateTime createdAt;
 
     private LocalDateTime updatedAt;
-
-    private Set<PermissionResponse> permissions;
 
 }

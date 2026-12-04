@@ -1,8 +1,8 @@
 package com.lms.project.exception;
 
-import org.springframework.web.bind.annotation.RestControllerAdvice;
+public class ForbiddenException extends RuntimeException {
 
-@RestControllerAdvice
-public class ForbiddenException {
-
+    public ForbiddenException(String msg) {
+        super(msg);
+    }
 }

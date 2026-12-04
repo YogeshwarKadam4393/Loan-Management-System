@@ -1,5 +1,6 @@
 package com.lms.project.entity;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.HashSet;
 import java.util.Set;
@@ -81,7 +82,8 @@ public class User {
     @Column(name = "profile_photo")
     private String profilePhoto;
 
- // @Default sets the same value in the database that we provide.    @Default
+ // @Default sets the same value in the database that we provide.    
+    @Default
     @Column(name = "is_active")
     private Boolean active = true;
 	

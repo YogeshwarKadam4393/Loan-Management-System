@@ -2,9 +2,15 @@ package com.lms.project.dto.response;
 
 import java.time.LocalDateTime;
 
+import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
 public class BranchResponse {
 
     private Long id;
@@ -17,13 +23,11 @@ public class BranchResponse {
 
     private String email;
 
-    private String phoneNumber;
+    private String phone;  
 
     private String managerName;
 
-    private String addressLine1;
-
-    private String addressLine2;
+    private String address;
 
     private String city;
 

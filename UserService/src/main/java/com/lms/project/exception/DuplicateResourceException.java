@@ -1,8 +1,8 @@
 package com.lms.project.exception;
 
-import org.springframework.web.bind.annotation.RestControllerAdvice;
+public class DuplicateResourceException extends RuntimeException {
 
-@RestControllerAdvice
-public class DuplicateResourceException {
-
+    public DuplicateResourceException(String msg) {
+        super(msg);
+    }
 }
